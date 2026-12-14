@@ -1,7 +1,5 @@
 import React from "react";
-import { switchName } from "../../index";
-import { switchGender } from "../../index";
-import { switchAge } from "../../index";
+import { switchAge, switchGender, switchName } from "../../directoryLogic";
 import "./style.css";
 
 function Navbar() {
@@ -10,45 +8,29 @@ function Navbar() {
       <a href="/">React Directory</a>
       <ul>
         <li>
-          <div
+          <button
             id="switch-name-text"
             onClick={switchName}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") switchName();
-            }}
-            role="button"
-            tabIndex={0}
+            type="button"
           >
             Sort by Name ▲
-          </div>
+          </button>
         </li>
         <li>
-          <div
-            id="switch-age-text"
-            onClick={switchAge}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") switchAge();
-            }}
-            role="button"
-            tabIndex={0}
-          >
+          <button id="switch-age-text" onClick={switchAge} type="button">
             Sort by Age ▼
-          </div>
+          </button>
         </li>
       </ul>
       <ul className="nav-links">
         <li>
-          <div
+          <button
             id="switch-gender-text"
             onClick={switchGender}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" || e.key === " ") switchGender();
-            }}
-            role="button"
-            tabIndex={0}
+            type="button"
           >
             Filter by Gender ⚨
-          </div>
+          </button>
         </li>
       </ul>
     </div>

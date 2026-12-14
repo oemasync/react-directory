@@ -1,6 +1,5 @@
 import React from "react";
-import { start } from "../../index";
-import { showByLocation } from "../../index";
+import { showByLocation, start } from "../../directoryLogic";
 
 function Search() {
   start();
@@ -16,8 +15,7 @@ function Search() {
             <input type="radio" name="options" id="radio-state"></input>State
           </label>
           <label>
-            <input type="radio" name="options" id="radio-postcode"></input>
-            Postcode
+            <input type="radio" name="options" id="radio-postcode"></input>Postcode
           </label>
         </div>
         <input type="text" id="input-bar"></input>
