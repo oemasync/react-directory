@@ -1,7 +1,6 @@
 import React from "react";
 import { start } from "../../index";
 import { showByLocation } from "../../index";
-import "./style.css";
 
 function Search() {
   start();
